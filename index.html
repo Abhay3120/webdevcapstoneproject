@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVA — modern streetwear and everyday essentials.">
+  <title>NOVA — Modern Streetwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement">FREE SHIPPING ON ORDERS OVER ₹2,499 <span>✦</span> NEW DROP JUST LANDED</div>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="NOVA home">NOVA<span>®</span></a>
+      <ul class="nav-links">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#shop" class="search-link">Search</a>
+        <a href="#newsletter" class="bag-link">Bag <span class="bag-count">0</span></a>
+      </div>
+    </nav>
+  </header>
+
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">NOVA / DROP 04</p>
+        <h1>Made for<br><em>your</em> everyday.</h1>
+        <p class="hero-text">Elevated essentials. Easy fits. Pieces that move with you from wherever the day starts.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="dot"></span> NEW SEASON · 2026</div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Streetwear fashion campaign featuring a model in neutral clothing">
+        <div class="image-tag">THE EVERYDAY<br>UNIFORM</div>
+        <div class="hero-image-caption">01 / 04 — CITY EDIT</div>
+      </div>
+    </section>
+
+
+    <section class="categories section-pad" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR FIT</p><h2>Shop by category</h2></div>
+        <a class="text-link" href="#shop">View all ↗</a>
+      </div>
+      <div class="category-grid">
+        <a class="category-card category-men" href="#shop"><span>01</span><h3>Tees & Tops</h3><p>Everyday layers ↗</p></a>
+        <a class="category-card category-bottoms" href="#shop"><span>02</span><h3>Bottoms</h3><p>Built to move ↗</p></a>
+        <a class="category-card category-accessories" href="#shop"><span>03</span><h3>Accessories</h3><p>Finish the fit ↗</p></a>
+      </div>
+    </section>
+
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading product-heading">
+        <div><p class="eyebrow">THE NOVA PICKS</p><h2>Best sellers</h2></div>
+        <div class="filter-note">Showing our everyday favourites</div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a href="#newsletter" class="product-image product-1" aria-label="View Core Oversized Tee"><span class="product-label">BEST SELLER</span><span class="quick-view">Quick view ↗</span></a>
+          <div class="product-info"><div><h3>Core Oversized Tee</h3><p>Stone / Relaxed fit</p></div><span class="price">₹1,299</span></div>
+        </article>
+        <article class="product-card">
+          <a href="#newsletter" class="product-image product-2" aria-label="View Everyday Hoodie"><span class="quick-view">Quick view ↗</span></a>
+          <div class="product-info"><div><h3>Everyday Hoodie</h3><p>Graphite / Heavyweight</p></div><span class="price">₹2,499</span></div>
+        </article>
+        <article class="product-card">
+          <a href="#newsletter" class="product-image product-3" aria-label="View Utility Cargo"><span class="quick-view">Quick view ↗</span></a>
+          <div class="product-info"><div><h3>Utility Cargo</h3><p>Olive / Straight leg</p></div><span class="price">₹2,199</span></div>
+        </article>
+        <article class="product-card">
+          <a href="#newsletter" class="product-image product-4" aria-label="View Daily Cap"><span class="quick-view">Quick view ↗</span></a>
+          <div class="product-info"><div><h3>Daily Cap</h3><p>Washed black / One size</p></div><span class="price">₹899</span></div>
+        </article>
+      </div>
+      <a class="button button-outline centered-button" href="#newsletter">Explore all products <span>↗</span></a>
+    </section>
+
+
+    <section class="statement" id="about">
+      <div class="statement-mark">N.</div>
+      <p class="eyebrow">LESS, BUT BETTER</p>
+      <h2>Good clothes.<br>Good days. <em>No noise.</em></h2>
+      <p class="statement-text">We believe the best wardrobe isn't the biggest one. It's the one you reach for, again and again. Thoughtful pieces, made to feel right.</p>
+      <a class="text-link light-link" href="#shop">Meet your new favourites ↗</a>
+    </section>
+
+
+    <section class="newsletter section-pad" id="newsletter">
+      <div class="newsletter-copy"><p class="eyebrow">STAY IN THE LOOP</p><h2>Good things.<br>In your inbox.</h2><p>First access to drops, new arrivals and the occasional little surprise.</p></div>
+      <form class="newsletter-form" action="#newsletter" method="get">
+        <label for="email">Your email address</label>
+        <div class="input-row"><input type="email" id="email" name="email" placeholder="name@email.com" required><button type="submit" aria-label="Subscribe to newsletter">↗</button></div>
+        <p class="form-note">By subscribing, you agree to receive updates from NOVA. Unsubscribe anytime.</p>
+      </form>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand footer-brand" href="#home">NOVA<span>®</span></a><p>Everyday, elevated.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 NOVA STUDIO</span><span>DESIGNED FOR EVERY DAY.</span><div class="social-links"><a href="#about" aria-label="Instagram (demo link)">IG</a><a href="#about" aria-label="Pinterest (demo link)">PT</a></div></div>
+  </footer>
+</body>
+</html>
